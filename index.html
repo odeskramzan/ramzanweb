@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ramzan Ali – Production Designer</title>
+<meta name="claude:search" content="Personal portfolio website of Ramzan Ali, a production designer at Yen Creative Sdn Bhd in Malaysia. Five pages: home, about, services, work and a contact form that saves messages to a database. Clean, dark and light themed layout.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#faf8f5;--fg:#1d1b19;--mut:#6b655e;--card:#fff;--line:#e4ded6;--acc:#c2410c;--accfg:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161412;--fg:#f3efe9;--mut:#a39b91;--card:#1f1c19;--line:#34302b;--acc:#fb923c;--accfg:#1a1209}}
+:root[data-theme="dark"]{--bg:#161412;--fg:#f3efe9;--mut:#a39b91;--card:#1f1c19;--line:#34302b;--acc:#fb923c;--accfg:#1a1209}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{max-width:960px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;flex-wrap:wrap}
+.logo{font-weight:700;letter-spacing:.02em}
+nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:block;padding:6px 12px;border-radius:999px;color:var(--mut);text-decoration:none;font-size:15px}
+nav a.on,nav a:hover{background:var(--acc);color:var(--accfg)}
+main{max-width:960px;margin:auto;padding:40px 20px 64px}
+section{display:none}section.on{display:block}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin:.2em 0}
+h2{font-size:1.7rem;margin:0 0 .5em}
+.tag{color:var(--acc);font-weight:600;text-transform:uppercase;font-size:13px;letter-spacing:.1em}
+p.lead{font-size:1.15rem;color:var(--mut);max-width:60ch}
+.btn{display:inline-block;background:var(--acc);color:var(--accfg);border:0;padding:12px 22px;border-radius:10px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;margin:8px 8px 0 0}
+.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.1rem}.card p{margin:0;color:var(--mut)}
+.ph{height:120px;border-radius:10px;margin-bottom:12px;background:linear-gradient(135deg,var(--acc),var(--line));opacity:.85}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:inherit}
+textarea{min-height:130px;resize:vertical}
+#msg{margin-top:14px;font-weight:600}
+.err{color:#dc2626}.ok{color:#16a34a}
+footer{text-align:center;color:var(--mut);padding:24px;border-top:1px solid var(--line);font-size:14px}
+</style>
+</head>
+<body>
+<header><nav>
+<span class="logo">Ramzan Ali</span>
+<ul id="menu">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></header>
+<main>
+<section id="home">
+<div class="tag">Production Designer · Malaysia</div>
+<h1>Designing the worlds your stories live in.</h1>
+<p class="lead">I'm Ramzan Ali, a production designer at Yen Creative Sdn Bhd, turning briefs and scripts into sets, spaces and visuals that look right on camera.</p>
+<a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Get in touch</a>
+</section>
+
+<section id="about">
+<h2>About me</h2>
+<p class="lead">I currently work as a Production Designer with Yen Creative Sdn Bhd in Malaysia. Before this I worked as a web consultant, and that mix of design and digital thinking shapes how I plan every project.</p>
+<div class="grid">
+<div class="card"><h3>Current role</h3><p>Production Designer, Yen Creative Sdn Bhd</p></div>
+<div class="card"><h3>Based in</h3><p>Malaysia</p></div>
+<div class="card"><h3>Background</h3><p>Design, production and web consulting</p></div>
+</div>
+</section>
+
+<section id="services">
+<h2>Services</h2>
+<p class="lead">Edit these to match exactly what you offer.</p>
+<div class="grid">
+<div class="card"><h3>Production design</h3><p>Visual concept and look development for film, commercials and events.</p></div>
+<div class="card"><h3>Set &amp; space design</h3><p>Layouts, sketches and build plans for sets and shoot locations.</p></div>
+<div class="card"><h3>Art direction &amp; styling</h3><p>Props, colour and styling that keep every frame consistent.</p></div>
+<div class="card"><h3>Web &amp; digital design</h3><p>Portfolio and business websites, drawing on my web consulting background.</p></div>
+</div>
+</section>
+
+<section id="work">
+<h2>Work</h2>
+<p class="lead">Add your real projects here: replace each tile with a title and short description.</p>
+<div class="grid">
+<div class="card"><div class="ph"></div><h3>Project one</h3><p>Short description</p></div>
+<div class="card"><div class="ph"></div><h3>Project two</h3><p>Short description</p></div>
+<div class="card"><div class="ph"></div><h3>Project three</h3><p>Short description</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="lead">Send a message and it is saved to my database.</p>
+<div class="card" style="margin-top:16px">
+<div id="form">
+<label for="n">Name</label><input id="n" maxlength="100" autocomplete="name">
+<label for="e">Email</label><input id="e" type="email" maxlength="150" autocomplete="email">
+<label for="s">Subject</label><input id="s" maxlength="150">
+<label for="m">Message</label><textarea id="m" maxlength="3000"></textarea>
+<button class="btn" id="send" type="button">Send message</button>
+<div id="msg" role="status"></div>
+</div></div>
+</section>
+</main>
+<footer>© 2026 Ramzan Ali · Production Designer, Yen Creative Sdn Bhd</footer>
+<script>
+var pages=["home","about","services","work","contact"];
+function route(){
+  var h=(location.hash||"#home").slice(1);if(pages.indexOf(h)<0)h="home";
+  pages.forEach(function(p){document.getElementById(p).classList.toggle("on",p===h)});
+  document.querySelectorAll("#menu a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+  window.scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();
+
+var db=null;
+(async function(){try{db=await claude.use("db")}catch(e){db=null}})();
+var msg=document.getElementById("msg");
+function say(t,c){msg.textContent=t;msg.className=c}
+document.getElementById("send").addEventListener("click",async function(){
+  var n=document.getElementById("n").value.trim(),e=document.getElementById("e").value.trim(),
+      s=document.getElementById("s").value.trim(),m=document.getElementById("m").value.trim();
+  if(!n||!e||!m){say("Please fill in name, email and message.","err");return}
+  if(!/^\S+@\S+\.\S+$/.test(e)){say("Please enter a valid email.","err");return}
+  if(!db){say("Saving is not available for this viewer yet. Please email me directly.","err");return}
+  var btn=this;btn.disabled=true;say("Sending…","");
+  try{
+    var id="m"+Date.now()+Math.random().toString(36).slice(2,7);
+    await db.doc("messages/"+id).set({name:n,email:e,subject:s,message:m,created:new Date().toISOString()});
+    say("Thank you! Your message was saved.","ok");
+    ["n","e","s","m"].forEach(function(i){document.getElementById(i).value=""});
+  }catch(err){say("Could not save the message. Please try again.","err")}
+  btn.disabled=false;
+});
+</script>
+</body>
+</html>
