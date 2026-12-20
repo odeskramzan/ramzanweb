@@ -39,7 +39,7 @@ input,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-
 textarea{min-height:130px;resize:vertical}
 #msg{margin-top:14px;font-weight:600}.err{color:#dc2626}.ok{color:#16a34a}
 footer{text-align:center;color:var(--mut);padding:24px;border-top:1px solid var(--line);font-size:14px}
-.gal img{width:100%;height:170px;object-fit:contain;background:#fff;border-radius:10px;margin-bottom:12px;display:block}.about-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;align-items:start}.about-video{position:sticky;top:90px}@media(max-width:780px){.about-grid{grid-template-columns:1fr}.about-video{position:static}}</style>
+.gal img{width:100%;height:170px;object-fit:contain;background:#fff;border-radius:10px;margin-bottom:12px;display:block}</style>
 </head>
 <body>
 <header><nav>
@@ -59,7 +59,7 @@ footer{text-align:center;color:var(--mut);padding:24px;border-top:1px solid var(
 
 <section id="about">
 <h2>About me</h2>
-<div class="about-grid"><div class="about-text">
+
 <p class="lead">I'm Ramzan Ali, a production designer at Yen Creative Sdn Bhd in Malaysia, with 13 years of experience across design, production and web. I turn ideas into finished, physical results: brand logos, sticker and sign artwork, and CNC-ready files that cut accurately the first time.</p>
 <p class="lead">I'm also a Web Consultant and WordPress &amp; Duda specialist. I help businesses, agencies and local service brands keep their web presence fast, accurate and search-friendly, without the technical headaches. From full site migrations and redesigns to technical SEO cleanup and day-to-day updates, I focus on practical solutions that turn websites into reliable business assets.</p>
 <p class="lead">In my design work I use CorelDRAW for precise vector artwork and AI tools to explore concepts faster, then refine everything by hand.</p>
@@ -72,8 +72,12 @@ footer{text-align:center;color:var(--mut);padding:24px;border-top:1px solid var(
 </ul>
 <p class="lead"><b>DM me for website help or collaborations!</b></p>
 <p class="social"><a class="btn alt" href="https://www.facebook.com/ramzan.ali.web.consultant" target="_blank" rel="noopener noreferrer">Facebook</a><a class="btn alt" href="https://www.linkedin.com/in/ramzan-web-consultant-wp-duda/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-</div>
-<div class="about-video"><video controls playsinline preload="metadata" poster="/_blob/23be43775fefdfb4df370ace024f9e6f" style="width:100%;border-radius:14px;border:1px solid var(--line);background:#161412;display:block"><source src="/_blob/541e62363c7272aa82154d57649bb844" type="video/mp4"><track kind="captions" srclang="en" label="English" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjAwMCAtLT4gMDA6MDA6MDMuNTAwClJhbXphbiBBbGkKUHJvZHVjdGlvbiBEZXNpZ25lcgpZZW4gQ3JlYXRpdmUgU2RuIEJoZCDCtyBNYWxheXNpYQoKMgowMDowMDowNC4wMDAgLS0+IDAwOjAwOjA2LjUwMAoxMysgeWVhcnMgb2YgZXhwZXJpZW5jZQppbiBkZXNpZ24sIHByb2R1Y3Rpb24gYW5kIHdlYgoKMwowMDowMDowNy4wMDAgLS0+IDAwOjAwOjEwLjUwMApXaGF0IEkgZG86CkxvZ28gZGVzaWduIMK3IFN0aWNrZXIgJiBzaWduIGFydHdvcmsKQ05DLXJlYWR5IGZpbGVzIMK3IFdvcmRQcmVzcyAmIER1ZGEgd2Vic2l0ZXMKCjQKMDA6MDA6MTEuMDAwIC0tPiAwMDowMDoxNC41MDAKU2VsZWN0ZWQgd29yawoKNQowMDowMDoxNS4wMDAgLS0+IDAwOjAwOjE4LjUwMApMZXQncyB3b3JrIHRvZ2V0aGVyClJhbXphbiBBbGkgwrcgUHJvZHVjdGlvbiBEZXNpZ25lcgpmYWNlYm9vay5jb20vcmFtemFuLmFsaS53ZWIuY29uc3VsdGFudApsaW5rZWRpbi5jb20vaW4vcmFtemFuLXdlYi1jb25zdWx0YW50LXdwLWR1ZGEK" default>Your browser can't play this video.</video></div></div>
+</section>
+
+<section id="intro">
+<h2>Meet Ramzan</h2>
+<p class="lead">A short intro video about me and my work.</p>
+<video controls playsinline preload="metadata" poster="/_blob/23be43775fefdfb4df370ace024f9e6f" style="width:100%;max-width:720px;border-radius:14px;border:1px solid var(--line);background:#161412;display:block"><source src="/_blob/541e62363c7272aa82154d57649bb844" type="video/mp4"><track kind="captions" srclang="en" label="English" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjAwMCAtLT4gMDA6MDA6MDMuNTAwClJhbXphbiBBbGkKUHJvZHVjdGlvbiBEZXNpZ25lcgpZZW4gQ3JlYXRpdmUgU2RuIEJoZCDCtyBNYWxheXNpYQoKMgowMDowMDowNC4wMDAgLS0+IDAwOjAwOjA2LjUwMAoxMysgeWVhcnMgb2YgZXhwZXJpZW5jZQppbiBkZXNpZ24sIHByb2R1Y3Rpb24gYW5kIHdlYgoKMwowMDowMDowNy4wMDAgLS0+IDAwOjAwOjEwLjUwMApXaGF0IEkgZG86CkxvZ28gZGVzaWduIMK3IFN0aWNrZXIgJiBzaWduIGFydHdvcmsKQ05DLXJlYWR5IGZpbGVzIMK3IFdvcmRQcmVzcyAmIER1ZGEgd2Vic2l0ZXMKCjQKMDA6MDA6MTEuMDAwIC0tPiAwMDowMDoxNC41MDAKU2VsZWN0ZWQgd29yawoKNQowMDowMDoxNS4wMDAgLS0+IDAwOjAwOjE4LjUwMApMZXQncyB3b3JrIHRvZ2V0aGVyClJhbXphbiBBbGkgwrcgUHJvZHVjdGlvbiBEZXNpZ25lcgpmYWNlYm9vay5jb20vcmFtemFuLmFsaS53ZWIuY29uc3VsdGFudApsaW5rZWRpbi5jb20vaW4vcmFtemFuLXdlYi1jb25zdWx0YW50LXdwLWR1ZGEK" default>Your browser can't play this video.</video>
 </section>
 
 <section id="services">
