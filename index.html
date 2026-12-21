@@ -145,21 +145,20 @@ footer{text-align:center;color:var(--mut);padding:24px;border-top:1px solid var(
 </main>
 <footer>© 2026 Ramzan Ali · Production Designer, Yen Creative Sdn Bhd · <a href="https://www.facebook.com/ramzan.ali.web.consultant" target="_blank" rel="noopener noreferrer" style="color:inherit">Facebook</a> · <a href="https://www.linkedin.com/in/ramzan-web-consultant-wp-duda/" target="_blank" rel="noopener noreferrer" style="color:inherit">LinkedIn</a></footer>
 <script>
-var db=null;
-(async function(){try{db=await claude.use("db")}catch(e){db=null}})();
-var msg=document.getElementById("xnpvgolz");
+var FORM_URL="https://formspree.io/f/xnpvgolz";
+var msg=document.getElementById("msg");
 function say(t,c){msg.textContent=t;msg.className=c}
 document.getElementById("send").addEventListener("click",async function(){
   var n=document.getElementById("n").value.trim(),e=document.getElementById("e").value.trim(),
       s=document.getElementById("s").value.trim(),m=document.getElementById("m").value.trim();
   if(!n||!e||!m){say("Please fill in name, email and message.","err");return}
   if(!/^\S+@\S+\.\S+$/.test(e)){say("Please enter a valid email.","err");return}
-  if(!db){say("Saving is not available for this viewer yet. Please email me directly.","err");return}
+  if(FORM_URL.indexOf("YOUR_FORM_ID")>-1){say("Contact form is not connected yet. Please email me directly.","err");return}
   var btn=this;btn.disabled=true;say("Sending…","");
   try{
     var id="m"+Date.now()+Math.random().toString(36).slice(2,7);
-    await db.doc("messages/"+id).set({name:n,email:e,subject:s,message:m,created:new Date().toISOString()});
-    say("Thank you! Your message was saved.","ok");
+    var r=await fetch(FORM_URL,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name:n,email:e,subject:s,message:m})});if(!r.ok)throw new Error("fail");
+    say("Thank you! Your message was sent.","ok");
     ["n","e","s","m"].forEach(function(i){document.getElementById(i).value=""});
   }catch(err){say("Could not save the message. Please try again.","err")}
   btn.disabled=false;
